@@ -41,4 +41,4 @@ Make.com-based agentic workflow using Groq/LLaMA 3, Gmail, and Google Sheets for
 
 ### 📫 Reach me
 
-LinkedIn · Email — *(add your links here)*
++263 78 652 9164
